@@ -1,6 +1,4 @@
-# TP : comparaison de trois implémentations REST
-
-Nom : ...
+# TP_Etude_De_Cas
 
 ## 1. Code des variantes
 
