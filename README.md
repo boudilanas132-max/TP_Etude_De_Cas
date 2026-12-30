@@ -1,30 +1,23 @@
 # TP_Etude_De_Cas
 
-
 1. Code des variantes
-
 Les trois variantes ont les mêmes endpoints et les mêmes mappings.
-
-variante-a-jersey/ : Jersey (JAX-RS) + Hibernate
-variante-c-restcontroller/ : Spring Boot + @RestController
-variante-d-data-rest/ : Spring Boot + Spring Data REST
-
+• variante-a-jersey/ : Jersey (JAX-RS) + Hibernate
+• variante-c-restcontroller/ : Spring Boot + @RestController
+• variante-d-data-rest/ : Spring Boot + Spring Data REST
 Endpoints :
-
-Catégories : GET (liste et par id), POST, PUT, DELETE sur /categories
-Items : GET (liste, par id, par categoryId), POST, PUT, DELETE sur /items
-Relation : GET /categories/{id}/items
+• Catégories : GET (liste et par id), POST, PUT, DELETE sur /categories
+• Items : GET (liste, par id, par categoryId), POST, PUT, DELETE sur /items
+• Relation : GET /categories/{id}/items
 2. Fichiers JMeter
-
 Dans le dossier jmeter/ :
-
-Scénarios : read-heavy.jmx, join-filter.jmx, mixed.jmx, heavy-body.jmx
-Ids : categories_ids.csv, items_ids.csv
-Payloads : payloads_1k.csv, payloads_5k.csv
+• Scénarios : read-heavy.jmx, join-filter.jmx, mixed.jmx, heavy-body.jmx
+• Ids : categories_ids.csv, items_ids.csv
+• Payloads : payloads_1k.csv, payloads_5k.csv
 3. Dashboards, exports et captures
-dashboards/ : dashboards Grafana (JVM et JMeter)
-resultats/csv/ : exports CSV
-resultats/captures/ : captures d'écran
+• dashboards/ : dashboards Grafana (JVM et JMeter)
+• resultats/csv/ : exports CSV
+• resultats/captures/ : captures d’écran
 4. Tableaux et analyse
 T0 : configuration
 Élément	Valeur
@@ -99,7 +92,7 @@ POST /categories	A
 POST /categories	C				
 POST /categories	D				
 T6 : incidents
-Run	Variante	Type d'erreur	%	Cause probable	Action corrective
+Run	Variante	Type d’erreur	%	Cause probable	Action corrective
 					
 T7 : synthèse
 Critère	Meilleure variante	Écart	Commentaires
@@ -107,12 +100,21 @@ Débit global (RPS)
 Latence p95			
 Stabilité (erreurs)			
 Empreinte CPU/RAM			
-Facilité d'exposition relationnelle			
+Facilité d’exposition relationnelle			
 Analyse
-Impact des JOIN : ...
-Pagination relationnelle : ...
-Format HAL : ...
-5. Recommandations d'usage
-Lecture relationnelle : je recommande la variante ... car ...
-Forte écriture : je recommande la variante ... car ...
-Exposition rapide d'un CRUD : je recommande la variante D, car Spring Data REST génère les routes CRUD à partir des repositories.
+• Impact des JOIN : ...
+• Pagination relationnelle : ...
+• Format HAL : ...
+5. Recommandations d’usage
+• Lecture relationnelle : je recommande la variante ... car ...
+• Forte écriture : je recommande la variante ... car ...
+• Exposition rapide d’un CRUD : je recommande la variante D, car Spring Data REST génère les routes CRUD à partir des repositories.
+
+
+
+
+
+
+	
+
+
